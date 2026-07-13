@@ -224,7 +224,7 @@ export const TESTIMONIALS = [
     role: "Diretora Clínica",
     company: "Clínica VitaSaúde",
     avatar: "https://i.pravatar.cc/150?img=47",
-    text: "A HighLab reorganizou completamente nosso atendimento. A automação de confirmação de consultas sozinha já pagou o investimento no primeiro mês.",
+    text: "A HiveLab reorganizou completamente nosso atendimento. A automação de confirmação de consultas sozinha já pagou o investimento no primeiro mês.",
   },
   {
     name: "Rafael Almeida",
@@ -252,7 +252,7 @@ export const TESTIMONIALS = [
     role: "Diretora Comercial",
     company: "Prime Imóveis",
     avatar: "https://i.pravatar.cc/150?img=45",
-    text: "A equipe da HighLab entrega tecnologia de verdade, com estratégia por trás. Nosso tempo de resposta a leads caiu drasticamente.",
+    text: "A equipe da HiveLab entrega tecnologia de verdade, com estratégia por trás. Nosso tempo de resposta a leads caiu drasticamente.",
   },
   {
     name: "Dr. Eduardo Lima",
@@ -302,8 +302,8 @@ export const FAQ = [
 
 export const SOCIAL_LINKS = [
   { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/5511999990000" },
-  { icon: FaInstagram, label: "Instagram", href: "https://instagram.com/highlabsolutions" },
-  { icon: FaLinkedinIn, label: "LinkedIn", href: "https://linkedin.com/company/highlabsolutions" },
+  { icon: FaInstagram, label: "Instagram", href: "https://instagram.com/hivelab" },
+  { icon: FaLinkedinIn, label: "LinkedIn", href: "https://linkedin.com/company/hivelab" },
 ];
 
 export { FiCheckCircle, FiClock, FiCode };

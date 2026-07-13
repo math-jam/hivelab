@@ -12,7 +12,7 @@ export default function Footer() {
           <div className="footer-brand">
             <a href="#top" className="logo">
               <span className="logo-mark">HL</span>
-              <span className="logo-text">HighLab<span className="gradient-text"> Solutions</span></span>
+              <span className="logo-text">Hive<span className="gradient-text">Lab</span></span>
             </a>
             <p className="footer-tagline">Tecnologia que impulsiona negócios locais.</p>
             <div className="footer-social">
@@ -37,7 +37,7 @@ export default function Footer() {
             <h4>Contato</h4>
             <ul>
               <li className="footer-contact-item"><FiPhone size={15} /> +55 (11) 99999-0000</li>
-              <li className="footer-contact-item"><FiMail size={15} /> contato@highlabsolutions.com.br</li>
+              <li className="footer-contact-item"><FiMail size={15} /> contato@hivelab.com.br</li>
               <li className="footer-contact-item"><FiMapPin size={15} /> Av. Paulista, 1000 — São Paulo, SP</li>
             </ul>
           </div>
@@ -54,7 +54,7 @@ export default function Footer() {
 
         <div className="footer-map">
           <iframe
-            title="Mapa de localização da HighLab Solutions"
+            title="Mapa de localização da HiveLab"
             src="https://www.google.com/maps?q=Avenida%20Paulista%2C%20S%C3%A3o%20Paulo&output=embed"
             width="100%"
             height="220"
@@ -65,7 +65,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {year} HighLab Solutions. Todos os direitos reservados.</p>
+          <p>© {year} HiveLab. Todos os direitos reservados.</p>
           <p>CNPJ 00.000.000/0001-00</p>
         </div>
       </div>

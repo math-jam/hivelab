@@ -15,7 +15,7 @@ export default function QuemSomos() {
         <Reveal as="div" className="quem-somos-media">
           <img
             src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
-            alt="Equipe da HighLab Solutions trabalhando em um projeto de tecnologia"
+            alt="Equipe da HiveLab trabalhando em um projeto de tecnologia"
             loading="lazy"
           />
           <div className="quem-somos-media-badge">
@@ -30,7 +30,7 @@ export default function QuemSomos() {
             Especialistas em transformar negócios locais através da <span className="gradient-text">tecnologia</span>.
           </Reveal>
           <Reveal as="p" delay={2} className="section-subtitle" style={{ marginBottom: 28 }}>
-            A HighLab Solutions nasceu para resolver um problema real: negócios locais que perdem clientes
+            A HiveLab nasceu para resolver um problema real: negócios locais que perdem clientes
             todos os dias por não terem tecnologia à altura da sua qualidade. Unimos design, engenharia e
             inteligência artificial para criar soluções que vendem, automatizam e escalam.
           </Reveal>

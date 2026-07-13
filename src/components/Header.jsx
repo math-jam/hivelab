@@ -23,7 +23,7 @@ export default function Header() {
       <div className="container header-inner">
         <a href="#top" className="logo" onClick={() => setOpen(false)}>
           <span className="logo-mark">HL</span>
-          <span className="logo-text">HighLab<span className="gradient-text"> Solutions</span></span>
+          <span className="logo-text">Hive<span className="gradient-text">Lab</span></span>
         </a>
 
         <nav className="nav-desktop">

@@ -9,7 +9,7 @@ export default function Diferenciais() {
         <Reveal as="div" className="section-head">
           <div className="eyebrow" style={{ marginInline: "auto" }}>Diferenciais</div>
           <h2 className="section-title">
-            Por que escolher a <span className="gradient-text">HighLab Solutions</span>.
+            Por que escolher a <span className="gradient-text">HiveLab</span>.
           </h2>
         </Reveal>
 

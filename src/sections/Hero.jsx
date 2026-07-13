@@ -18,7 +18,7 @@ export default function Hero() {
           </Reveal>
 
           <Reveal as="p" delay={2} className="hero-subtitle">
-            A HighLab Solutions cria sites, sistemas, automações e inteligência artificial
+            A HiveLab cria sites, sistemas, automações e inteligência artificial
             para que empresas locais vendam mais, otimizem processos e se destaquem da concorrência.
           </Reveal>
 
@@ -33,12 +33,12 @@ export default function Hero() {
 
           <Reveal as="div" delay={4} className="hero-trust">
             <div className="hero-trust-avatars">
-              <img src="https://i.pravatar.cc/64?img=47" alt="Cliente satisfeito HighLab" />
-              <img src="https://i.pravatar.cc/64?img=12" alt="Cliente satisfeito HighLab" />
-              <img src="https://i.pravatar.cc/64?img=32" alt="Cliente satisfeito HighLab" />
-              <img src="https://i.pravatar.cc/64?img=15" alt="Cliente satisfeito HighLab" />
+              <img src="https://i.pravatar.cc/64?img=47" alt="Cliente satisfeito HiveLab" />
+              <img src="https://i.pravatar.cc/64?img=12" alt="Cliente satisfeito HiveLab" />
+              <img src="https://i.pravatar.cc/64?img=32" alt="Cliente satisfeito HiveLab" />
+              <img src="https://i.pravatar.cc/64?img=15" alt="Cliente satisfeito HiveLab" />
             </div>
-            <span>+200 negócios já confiam na HighLab</span>
+            <span>+200 negócios já confiam na HiveLab</span>
           </Reveal>
         </div>
 
@@ -47,7 +47,7 @@ export default function Hero() {
             <div className="hero-panel-glow" />
             <div className="hero-panel-header">
               <span className="dot dot-red" /><span className="dot dot-yellow" /><span className="dot dot-green" />
-              <span className="hero-panel-title">painel · highlab.app</span>
+              <span className="hero-panel-title">painel · hivelab.app</span>
             </div>
 
             <div className="hero-panel-body">
