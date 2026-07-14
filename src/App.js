@@ -1,23 +1,41 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import WhatsAppFloat from "./components/WhatsAppFloat";
+import Hero from "./sections/Hero";
+import Stats from "./sections/Stats";
+import QuemSomos from "./sections/QuemSomos";
+import Servicos from "./sections/Servicos";
+import Nichos from "./sections/Nichos";
+import ComoTrabalhamos from "./sections/ComoTrabalhamos";
+import Diferenciais from "./sections/Diferenciais";
+import Cases from "./sections/Cases";
+import Depoimentos from "./sections/Depoimentos";
+import Tecnologias from "./sections/Tecnologias";
+import Processo from "./sections/Processo";
+import FAQ from "./sections/FAQ";
+import CTAFinal from "./sections/CTAFinal";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <main>
+        <Hero />
+        <Stats />
+        <QuemSomos />
+        <Servicos />
+        <Nichos />
+        <ComoTrabalhamos />
+        <Diferenciais />
+        <Cases />
+        <Depoimentos />
+        <Tecnologias />
+        <Processo />
+        <FAQ />
+        <CTAFinal />
+      </main>
+      <Footer />
+      <WhatsAppFloat />
     </div>
   );
 }

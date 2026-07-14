@@ -1,0 +1,55 @@
+.cta-final {
+  position: relative;
+  overflow: hidden;
+  padding: 130px 0;
+  background: radial-gradient(ellipse 70% 70% at 50% 50%, rgba(139, 92, 246, 0.16), transparent 65%), var(--bg);
+  border-top: 1px solid var(--border);
+}
+
+.cta-orb-1 {
+  width: 420px;
+  height: 420px;
+  top: -140px;
+  left: 5%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.3), transparent 70%);
+}
+
+.cta-orb-2 {
+  width: 420px;
+  height: 420px;
+  bottom: -160px;
+  right: 5%;
+  background: radial-gradient(circle, rgba(192, 38, 211, 0.28), transparent 70%);
+}
+
+.cta-final-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-final-title {
+  font-size: clamp(30px, 4.5vw, 48px);
+  color: var(--white);
+  margin-bottom: 20px;
+}
+
+.cta-final-subtitle {
+  font-size: 17.5px;
+  color: var(--text-secondary);
+  margin-bottom: 36px;
+  line-height: 1.7;
+}
+
+.btn-lg {
+  padding: 19px 40px;
+  font-size: 16.5px;
+}
+
+.cta-final-note {
+  margin-top: 20px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
