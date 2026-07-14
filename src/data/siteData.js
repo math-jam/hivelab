@@ -9,7 +9,6 @@ export const NAV_LINKS = [
   { label: "Serviços", href: "#servicos" },
   { label: "Soluções", href: "#nichos" },
   { label: "Como Trabalhamos", href: "#como-trabalhamos" },
-  { label: "Cases", href: "#cases" },
   { label: "Tecnologias", href: "#tecnologias" },
   { label: "FAQ", href: "#faq" },
 ];
@@ -167,56 +166,6 @@ export const DIFFERENTIALS = [
   { icon: FiHeart, title: "Suporte Dedicado", description: "Time disponível para te ajudar antes, durante e depois do projeto." },
 ];
 
-export const CASES = [
-  {
-    company: "Clínica VitaSaúde",
-    segment: "Clínica Médica",
-    problem: "Agenda desorganizada e alto índice de faltas em consultas.",
-    solution: "Sistema de agendamento online com confirmação automática via WhatsApp.",
-    result: "Redução de 68% nas faltas e +40% de agendamentos mensais.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-  },
-  {
-    company: "Sorriso Odonto",
-    segment: "Clínica Odontológica",
-    problem: "Baixa visibilidade online e dependência de indicações.",
-    solution: "Site institucional otimizado + SEO Local + Google Meu Negócio.",
-    result: "+150% de novos pacientes vindos do Google em 6 meses.",
-    image: "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80",
-  },
-  {
-    company: "Almeida & Barros Advocacia",
-    segment: "Escritório de Advocacia",
-    problem: "Site desatualizado sem geração de leads qualificados.",
-    solution: "Novo site institucional com landing pages por área do direito.",
-    result: "+90 leads qualificados por mês via formulário e WhatsApp.",
-    image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80",
-  },
-  {
-    company: "Sabor & Cia Restaurante",
-    segment: "Restaurante",
-    problem: "Pedidos manuais gerando erros e demora no atendimento.",
-    solution: "Cardápio digital integrado a chatbot de pedidos no WhatsApp.",
-    result: "Atendimento 3x mais rápido e ticket médio 22% maior.",
-    image: "https://images.unsplash.com/photo-1541746972996-4e0b0f43e02a?auto=format&fit=crop&w=900&q=80",
-  },
-  {
-    company: "PowerFit Academia",
-    segment: "Academia",
-    problem: "Alta taxa de cancelamento e falta de controle de matrículas.",
-    solution: "Sistema de gestão de alunos com automação de cobrança e renovação.",
-    result: "Redução de 35% na inadimplência e +25% de retenção.",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=80",
-  },
-  {
-    company: "Prime Imóveis",
-    segment: "Imobiliária",
-    problem: "Leads perdidos por demora no primeiro contato.",
-    solution: "Portal de imóveis com chatbot de qualificação automática 24h.",
-    result: "Tempo de resposta caiu de horas para segundos, +60% conversão.",
-    image: "https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?auto=format&fit=crop&w=900&q=80",
-  },
-];
 
 export const TESTIMONIALS = [
   {
@@ -301,7 +250,7 @@ export const FAQ = [
 ];
 
 export const SOCIAL_LINKS = [
-  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/5511999990000" },
+  { icon: FaWhatsapp, label: "WhatsApp", href: "https://wa.me/5534999193929" },
   { icon: FaInstagram, label: "Instagram", href: "https://instagram.com/hivelab" },
   { icon: FaLinkedinIn, label: "LinkedIn", href: "https://linkedin.com/company/hivelab" },
 ];

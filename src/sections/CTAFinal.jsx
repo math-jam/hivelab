@@ -18,7 +18,7 @@ export default function CTAFinal() {
           o seu negócio em poucas semanas. Sem compromisso, sem enrolação.
         </Reveal>
         <Reveal as="div" delay={3} className="cta-final-actions">
-          <a href="https://wa.me/5511999990000" target="_blank" rel="noreferrer" className="btn btn-primary btn-lg">
+          <a href="https://wa.me/5534999193929" target="_blank" rel="noreferrer" className="btn btn-primary btn-lg">
             Solicitar Orçamento <FiArrowRight />
           </a>
         </Reveal>

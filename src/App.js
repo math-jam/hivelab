@@ -8,7 +8,6 @@ import Servicos from "./sections/Servicos";
 import Nichos from "./sections/Nichos";
 import ComoTrabalhamos from "./sections/ComoTrabalhamos";
 import Diferenciais from "./sections/Diferenciais";
-import Cases from "./sections/Cases";
 import Depoimentos from "./sections/Depoimentos";
 import Tecnologias from "./sections/Tecnologias";
 import Processo from "./sections/Processo";
@@ -27,7 +26,6 @@ function App() {
         <Nichos />
         <ComoTrabalhamos />
         <Diferenciais />
-        <Cases />
         <Depoimentos />
         <Tecnologias />
         <Processo />

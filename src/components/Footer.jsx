@@ -36,7 +36,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Contato</h4>
             <ul>
-              <li className="footer-contact-item"><FiPhone size={15} /> +55 (11) 99999-0000</li>
+              <li className="footer-contact-item"><FiPhone size={15} /> +55 (34) 99919-3929</li>
               <li className="footer-contact-item"><FiMail size={15} /> contato@hivelab.com.br</li>
               <li className="footer-contact-item"><FiMapPin size={15} /> Av. Paulista, 1000 — São Paulo, SP</li>
             </ul>
