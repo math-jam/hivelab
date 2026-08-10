@@ -8,8 +8,8 @@ import { FaWhatsapp, FaInstagram, FaLinkedinIn, FaTooth, FaGavel, FaUtensils, Fa
 export const NAV_LINKS = [
   { label: "Serviços", href: "#servicos" },
   { label: "Soluções", href: "#nichos" },
+  { label: "Preços", href: "#precos" },
   { label: "Como Trabalhamos", href: "#como-trabalhamos" },
-  { label: "Tecnologias", href: "#tecnologias" },
   { label: "FAQ", href: "#faq" },
 ];
 

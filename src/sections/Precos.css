@@ -1,0 +1,306 @@
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* ── Card base ── */
+.pricing-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 36px 30px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: transform 0.4s var(--ease), border-color 0.4s var(--ease),
+    box-shadow 0.4s var(--ease), background 0.4s var(--ease);
+  overflow: hidden;
+}
+
+.pricing-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s var(--ease);
+  pointer-events: none;
+}
+
+.pricing-card--cyan::before {
+  background: radial-gradient(
+    320px circle at 50% 0%,
+    rgba(34, 211, 238, 0.1),
+    transparent 70%
+  );
+}
+
+.pricing-card--purple::before {
+  background: radial-gradient(
+    320px circle at 50% 0%,
+    rgba(139, 92, 246, 0.14),
+    transparent 70%
+  );
+}
+
+.pricing-card--gold::before {
+  background: radial-gradient(
+    320px circle at 50% 0%,
+    rgba(251, 191, 36, 0.1),
+    transparent 70%
+  );
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--border-strong);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.4);
+}
+
+.pricing-card:hover::before {
+  opacity: 1;
+}
+
+/* ── Highlight (middle card) ── */
+.pricing-card--highlight {
+  border-color: rgba(139, 92, 246, 0.4);
+  background: linear-gradient(
+    160deg,
+    rgba(14, 17, 32, 1) 0%,
+    rgba(18, 14, 42, 1) 100%
+  );
+  box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.25), 0 20px 60px rgba(0, 0, 0, 0.4),
+    0 0 60px rgba(139, 92, 246, 0.1);
+}
+
+.pricing-card--highlight:hover {
+  border-color: rgba(139, 92, 246, 0.7);
+  box-shadow: 0 0 0 1px rgba(139, 92, 246, 0.5), 0 30px 70px rgba(0, 0, 0, 0.5),
+    0 0 80px rgba(139, 92, 246, 0.18);
+}
+
+/* ── Badge ── */
+.pricing-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: var(--gradient-primary);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+}
+
+/* ── Icon ── */
+.pricing-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+  border: 1px solid var(--border-strong);
+  transition: transform 0.4s var(--ease);
+}
+
+.pricing-card:hover .pricing-icon {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+.pricing-icon--cyan {
+  background: rgba(34, 211, 238, 0.12);
+  color: #22d3ee;
+}
+
+.pricing-icon--purple {
+  background: rgba(139, 92, 246, 0.15);
+  color: #a78bfa;
+}
+
+.pricing-icon--gold {
+  background: rgba(251, 191, 36, 0.12);
+  color: #fbbf24;
+}
+
+/* ── Text ── */
+.pricing-name {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--white);
+  font-family: var(--font-heading);
+  margin-bottom: 6px;
+}
+
+.pricing-tagline {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+/* ── Price ── */
+.pricing-price-wrap {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.pricing-currency {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  line-height: 1;
+  align-self: flex-start;
+  margin-top: 8px;
+}
+
+.pricing-price {
+  font-size: 52px;
+  font-weight: 800;
+  color: var(--white);
+  font-family: var(--font-heading);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.pricing-price--custom {
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+.pricing-period {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  align-self: flex-end;
+  margin-bottom: 6px;
+  margin-left: 4px;
+}
+
+/* ── Features ── */
+.pricing-features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-bottom: 32px;
+  flex: 1;
+}
+
+.pricing-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+}
+
+.pricing-features svg {
+  flex-shrink: 0;
+  color: var(--accent-cyan);
+}
+
+.pricing-card--purple .pricing-features svg {
+  color: var(--accent-purple-light);
+}
+
+.pricing-card--gold .pricing-features svg {
+  color: #fbbf24;
+}
+
+/* ── CTA ── */
+.pricing-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-primary);
+  transition: all 0.3s var(--ease);
+  margin-top: auto;
+}
+
+.pricing-cta--solid {
+  background: var(--gradient-primary);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.3);
+}
+
+.pricing-cta:hover,
+.pricing-cta--cyan:hover {
+  background: rgba(34, 211, 238, 0.12);
+  border-color: rgba(34, 211, 238, 0.4);
+  color: #22d3ee;
+}
+
+.pricing-cta--solid:hover {
+  background: var(--gradient-primary);
+  box-shadow: 0 12px 32px rgba(139, 92, 246, 0.45);
+  opacity: 0.9;
+  color: #fff;
+}
+
+.pricing-cta--gold:hover {
+  background: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.4);
+  color: #fbbf24;
+}
+
+.pricing-arrow {
+  transition: transform 0.3s var(--ease);
+}
+
+.pricing-arrow--active {
+  transform: translateX(4px);
+}
+
+/* ── Disclaimer ── */
+.pricing-disclaimer {
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-top: 36px;
+}
+
+.pricing-disclaimer a {
+  color: var(--accent-purple-light);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    max-width: 480px;
+    margin-inline: auto;
+  }
+
+  .pricing-card--highlight {
+    order: -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .pricing-card {
+    padding: 28px 22px 24px;
+  }
+
+  .pricing-price {
+    font-size: 44px;
+  }
+}

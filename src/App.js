@@ -11,6 +11,7 @@ import Diferenciais from "./sections/Diferenciais";
 import Depoimentos from "./sections/Depoimentos";
 import Tecnologias from "./sections/Tecnologias";
 import Processo from "./sections/Processo";
+import Precos from "./sections/Precos";
 import FAQ from "./sections/FAQ";
 import CTAFinal from "./sections/CTAFinal";
 
@@ -29,6 +30,7 @@ function App() {
         <Depoimentos />
         <Tecnologias />
         <Processo />
+        <Precos />
         <FAQ />
         <CTAFinal />
       </main>
