@@ -12,7 +12,7 @@ export default function ComoTrabalhamos() {
             Um processo <span className="gradient-text">claro e eficiente</span> do início ao fim.
           </h2>
           <p className="section-subtitle">
-            Sem surpresas. Você acompanha cada etapa do projeto com transparência total.
+            Sem surpresas. Você acompanha cada etapa do seu site com transparência total.
           </p>
         </Reveal>
 

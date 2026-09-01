@@ -1,8 +1,10 @@
 .pricing-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 24px;
   align-items: stretch;
+  max-width: 900px;
+  margin-inline: auto;
 }
 
 /* ── Card base ── */
@@ -146,9 +148,23 @@
 /* ── Price ── */
 .pricing-price-wrap {
   display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 28px;
+}
+
+.pricing-from {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.pricing-value-row {
+  display: flex;
   align-items: flex-end;
   gap: 4px;
-  margin-bottom: 28px;
   flex-wrap: wrap;
 }
 

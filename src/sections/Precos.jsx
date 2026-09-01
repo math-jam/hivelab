@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FiCheck, FiArrowRight, FiZap, FiLayout, FiStar } from "react-icons/fi";
+import { FiCheck, FiArrowRight, FiZap, FiLayout } from "react-icons/fi";
 import Reveal from "../components/Reveal";
 import "./Precos.css";
 
@@ -13,11 +13,12 @@ const PLANS = [
     priceNote: "pagamento único",
     color: "cyan",
     features: [
+      "Página única de alta conversão",
       "Design exclusivo e responsivo",
-      "Foco total em conversão",
       "Integração com WhatsApp",
       "Formulário de captura de leads",
       "SEO técnico básico",
+      "Domínio, SSL e publicação",
       "Entrega em até 10 dias",
       "1 revisão incluída",
     ],
@@ -27,12 +28,12 @@ const PLANS = [
   {
     id: "site",
     icon: FiLayout,
-    name: "Site Profissional",
+    name: "Site Completo",
     tagline: "Presença digital completa",
     price: "997",
     priceNote: "pagamento único",
     color: "purple",
-    badge: "Mais popular",
+    badge: "Mais completo",
     features: [
       "Tudo do plano Landing Page",
       "Até 8 páginas personalizadas",
@@ -40,34 +41,11 @@ const PLANS = [
       "Painel de gerenciamento",
       "SEO avançado on-page",
       "Performance nota A no Google",
-      "Certificado SSL + hospedagem",
       "Entrega em até 25 dias",
       "3 revisões incluídas",
     ],
     cta: "Quero meu Site",
     highlight: true,
-  },
-  {
-    id: "premium",
-    icon: FiStar,
-    name: "Site Premium",
-    tagline: "Solução sob medida para escalar",
-    price: null,
-    priceNote: "sob demanda",
-    color: "gold",
-    features: [
-      "Tudo do plano Site Profissional",
-      "Sistema web personalizado",
-      "Integrações com APIs externas",
-      "Automações e chatbots",
-      "Inteligência Artificial integrada",
-      "Painel administrativo avançado",
-      "Múltiplos usuários e permissões",
-      "Suporte dedicado por 3 meses",
-      "Escopo definido juntos",
-    ],
-    cta: "Solicitar Proposta",
-    highlight: false,
   },
 ];
 
@@ -83,7 +61,8 @@ export default function Precos() {
             Planos claros, sem <span className="gradient-text">surpresas</span>.
           </h2>
           <p className="section-subtitle">
-            Escolha o plano ideal para o seu momento. Do primeiro site ao sistema completo, temos a solução certa para o seu negócio crescer.
+            Trabalhamos com duas opções: landing page e site completo. Escolha a que faz sentido
+            para o seu momento e fechamos o valor final na proposta.
           </p>
         </Reveal>
 
@@ -111,15 +90,12 @@ export default function Precos() {
                 <div className="pricing-tagline">{plan.tagline}</div>
 
                 <div className="pricing-price-wrap">
-                  {plan.price ? (
-                    <>
-                      <span className="pricing-currency">R$</span>
-                      <span className="pricing-price">{plan.price}</span>
-                    </>
-                  ) : (
-                    <span className="pricing-price pricing-price--custom">Sob consulta</span>
-                  )}
-                  <span className="pricing-period">{plan.priceNote}</span>
+                  <span className="pricing-from">a partir de</span>
+                  <span className="pricing-value-row">
+                    <span className="pricing-currency">R$</span>
+                    <span className="pricing-price">{plan.price}</span>
+                    <span className="pricing-period">{plan.priceNote}</span>
+                  </span>
                 </div>
 
                 <ul className="pricing-features">

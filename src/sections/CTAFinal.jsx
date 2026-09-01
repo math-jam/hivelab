@@ -14,8 +14,8 @@ export default function CTAFinal() {
           <br />E o seu negócio?
         </Reveal>
         <Reveal as="p" delay={2} className="cta-final-subtitle">
-          Fale agora com nossos especialistas e descubra como a tecnologia pode transformar
-          o seu negócio em poucas semanas. Sem compromisso, sem enrolação.
+          Fale agora com a gente e descubra qual opção faz mais sentido para você:
+          landing page ou site completo. Sem compromisso, sem enrolação.
         </Reveal>
         <Reveal as="div" delay={3} className="cta-final-actions">
           <a href="https://wa.me/5534999193929" target="_blank" rel="noreferrer" className="btn btn-primary btn-lg">
@@ -23,7 +23,7 @@ export default function CTAFinal() {
           </a>
         </Reveal>
         <Reveal as="p" delay={4} className="cta-final-note">
-          Resposta em até 24 horas · Sem custo para o diagnóstico inicial
+          Resposta em até 24 horas · Orçamento sem custo
         </Reveal>
       </div>
     </section>

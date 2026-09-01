@@ -1,4 +1,4 @@
-import { FiArrowRight, FiPlay, FiTrendingUp, FiCpu, FiCheckCircle } from "react-icons/fi";
+import { FiArrowRight, FiPlay, FiTrendingUp, FiSmartphone, FiLayout, FiCheckCircle } from "react-icons/fi";
 import Reveal from "../components/Reveal";
 import "./Hero.css";
 
@@ -14,31 +14,21 @@ export default function Hero() {
           <Reveal as="div" className="eyebrow">Tecnologia para negócios locais</Reveal>
 
           <Reveal as="h1" delay={1} className="hero-title">
-            Tecnologia que <span className="gradient-text">impulsiona</span> o crescimento do seu negócio.
+            Landing pages e sites que <span className="gradient-text">convertem</span> visitantes em clientes.
           </Reveal>
 
           <Reveal as="p" delay={2} className="hero-subtitle">
-            A HiveLab cria sites, sistemas, automações e inteligência artificial
-            para que empresas locais vendam mais, otimizem processos e se destaquem da concorrência.
+            A HiveLab é especializada em duas coisas: landing pages de alta conversão e
+            sites completos para empresas locais. Design moderno, performance e foco em resultado.
           </Reveal>
 
           <Reveal as="div" delay={3} className="hero-actions">
             <a href="#cta-final" className="btn btn-primary">
               Solicitar Orçamento <FiArrowRight />
             </a>
-            <a href="#servicos" className="btn btn-secondary">
-              <FiPlay /> Ver Soluções
+            <a href="#precos" className="btn btn-secondary">
+              <FiPlay /> Ver Preços
             </a>
-          </Reveal>
-
-          <Reveal as="div" delay={4} className="hero-trust">
-            <div className="hero-trust-avatars">
-              <img src="https://i.pravatar.cc/64?img=47" alt="Cliente satisfeito HiveLab" />
-              <img src="https://i.pravatar.cc/64?img=12" alt="Cliente satisfeito HiveLab" />
-              <img src="https://i.pravatar.cc/64?img=32" alt="Cliente satisfeito HiveLab" />
-              <img src="https://i.pravatar.cc/64?img=15" alt="Cliente satisfeito HiveLab" />
-            </div>
-            <span>+200 negócios já confiam na HiveLab</span>
           </Reveal>
         </div>
 
@@ -66,12 +56,12 @@ export default function Hero() {
 
               <div className="hero-metric-row">
                 <div className="hero-metric">
-                  <span className="hero-metric-label"><FiTrendingUp size={13} /> Conversão</span>
-                  <span className="hero-metric-value">+64%</span>
+                  <span className="hero-metric-label"><FiTrendingUp size={13} /> Foco</span>
+                  <span className="hero-metric-value">Conversão</span>
                 </div>
                 <div className="hero-metric">
-                  <span className="hero-metric-label"><FiCpu size={13} /> Automação IA</span>
-                  <span className="hero-metric-value">Ativa</span>
+                  <span className="hero-metric-label"><FiSmartphone size={13} /> Responsivo</span>
+                  <span className="hero-metric-value">100%</span>
                 </div>
               </div>
 
@@ -86,20 +76,20 @@ export default function Hero() {
           <div className="floating-card floating-card-1">
             <FiCheckCircle color="#22d3ee" />
             <div>
-              <strong>Automação ativa</strong>
-              <span>Confirmações enviadas via WhatsApp</span>
+              <strong>Landing Page</strong>
+              <span>Uma página feita para converter</span>
             </div>
           </div>
 
           <div className="floating-card floating-card-2">
-            <FiCpu color="#a78bfa" />
+            <FiLayout color="#a78bfa" />
             <div>
-              <strong>IA em operação</strong>
-              <span>Atendimento 24h respondendo leads</span>
+              <strong>Site Completo</strong>
+              <span>Sua presença digital completa</span>
             </div>
           </div>
 
-          <div className="floating-badge">98% satisfação</div>
+          <div className="floating-badge">Entrega rápida</div>
         </Reveal>
       </div>
     </section>

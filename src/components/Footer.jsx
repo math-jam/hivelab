@@ -14,7 +14,7 @@ export default function Footer() {
               <span className="logo-mark">HL</span>
               <span className="logo-text">Hive<span className="gradient-text">Lab</span></span>
             </a>
-            <p className="footer-tagline">Tecnologia que impulsiona negócios locais.</p>
+            <p className="footer-tagline">Landing pages e sites completos para negócios locais.</p>
             <div className="footer-social">
               {SOCIAL_LINKS.map((s) => (
                 <a key={s.label} href={s.href} target="_blank" rel="noreferrer" aria-label={s.label} className="social-icon">

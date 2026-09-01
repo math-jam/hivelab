@@ -3,9 +3,9 @@ import Reveal from "../components/Reveal";
 import "./QuemSomos.css";
 
 const POINTS = [
-  "Times multidisciplinares em tecnologia, design e estratégia",
+  "Especialistas em landing pages e sites completos",
   "Foco absoluto em resultado e conversão para o seu negócio",
-  "Metodologia ágil com entregas contínuas e transparentes",
+  "Processo transparente, com prazo e escopo definidos",
 ];
 
 export default function QuemSomos() {
@@ -19,20 +19,20 @@ export default function QuemSomos() {
             loading="lazy"
           />
           <div className="quem-somos-media-badge">
-            <strong>+8 anos</strong>
-            <span>de experiência em tecnologia</span>
+            <strong>Foco</strong>
+            <span>landing pages e sites completos</span>
           </div>
         </Reveal>
 
         <div className="quem-somos-copy">
           <Reveal as="div" className="eyebrow">Quem Somos</Reveal>
           <Reveal as="h2" delay={1} className="section-title">
-            Especialistas em transformar negócios locais através da <span className="gradient-text">tecnologia</span>.
+            Especialistas em colocar negócios locais <span className="gradient-text">na internet</span>.
           </Reveal>
           <Reveal as="p" delay={2} className="section-subtitle" style={{ marginBottom: 28 }}>
             A HiveLab nasceu para resolver um problema real: negócios locais que perdem clientes
-            todos os dias por não terem tecnologia à altura da sua qualidade. Unimos design, engenharia e
-            inteligência artificial para criar soluções que vendem, automatizam e escalam.
+            todos os dias por não terem uma presença digital à altura da sua qualidade. Por isso
+            fazemos só duas coisas — landing pages e sites completos — e fazemos bem feito.
           </Reveal>
 
           <ul className="quem-somos-points">
@@ -45,7 +45,7 @@ export default function QuemSomos() {
           </ul>
 
           <Reveal as="a" delay={5} href="#servicos" className="btn btn-secondary">
-            Conheça nossas soluções
+            Conheça nossos serviços
           </Reveal>
         </div>
       </div>

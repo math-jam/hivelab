@@ -10,11 +10,11 @@ export default function Servicos() {
         <Reveal as="div" className="section-head">
           <div className="eyebrow" style={{ marginInline: "auto" }}>Nossos Serviços</div>
           <h2 className="section-title">
-            Soluções completas para o seu negócio <span className="gradient-text">vender mais</span>.
+            Duas formas de colocar seu negócio <span className="gradient-text">online</span>.
           </h2>
           <p className="section-subtitle">
-            De sites institucionais a inteligência artificial: tudo o que sua empresa precisa para
-            competir no mundo digital, em um só lugar.
+            Fazemos landing pages e sites completos. Nada além disso — e é por isso que
+            entregamos com qualidade e no prazo.
           </p>
         </Reveal>
 
